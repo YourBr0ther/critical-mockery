@@ -1,0 +1,239 @@
+.results-display {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.results-header h2 {
+  text-align: center;
+  color: #ffd700;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.score-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.main-score {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 2rem 3rem;
+  background: rgba(0, 0, 0, 0.4);
+  border: 4px solid #ffd700;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+}
+
+.score-number {
+  font-size: 5rem;
+  font-weight: bold;
+  color: #ffd700;
+  line-height: 1;
+}
+
+.score-label {
+  font-size: 2rem;
+  color: #daa520;
+}
+
+.score-rating {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.damage-modifier {
+  text-align: center;
+  background: linear-gradient(135deg, rgba(220, 20, 60, 0.2) 0%, rgba(139, 0, 0, 0.2) 100%);
+  padding: 2rem;
+  border-radius: 15px;
+  border: 2px solid #dc143c;
+  margin-bottom: 2rem;
+}
+
+.damage-modifier h3 {
+  color: #ffd700;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.damage-value {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #dc143c;
+  margin: 1rem 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.damage-description {
+  color: #daa520;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.commentary {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #daa520;
+  margin-bottom: 2rem;
+}
+
+.commentary h3 {
+  color: #ffd700;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.commentary-text {
+  color: #e6e6e6;
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.transcription {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #666;
+  margin-bottom: 2rem;
+}
+
+.transcription h3 {
+  color: #ffd700;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.transcription-text {
+  color: #e6e6e6;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.breakdown {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 2rem;
+  border-radius: 10px;
+  border: 2px solid #444;
+  margin-bottom: 2rem;
+}
+
+.breakdown h3 {
+  color: #ffd700;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.breakdown-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.breakdown-item {
+  display: grid;
+  grid-template-columns: 120px 1fr 60px;
+  align-items: center;
+  gap: 1rem;
+}
+
+.breakdown-label {
+  color: #daa520;
+  font-weight: bold;
+}
+
+.breakdown-bar {
+  height: 20px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #444;
+}
+
+.breakdown-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ffd700 0%, #ff8c00 100%);
+  transition: width 0.5s ease;
+}
+
+.breakdown-score {
+  color: #ffd700;
+  font-weight: bold;
+  text-align: right;
+}
+
+.new-insult-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1.2rem 2rem;
+  background: linear-gradient(135deg, #8b0000 0%, #dc143c 100%);
+  color: #ffd700;
+  border: 3px solid #ffd700;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.new-insult-button:hover {
+  background: linear-gradient(135deg, #a00000 0%, #ff1744 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(220, 20, 60, 0.5);
+  border-color: #ffed4e;
+}
+
+.new-insult-button span {
+  font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .results-display {
+    padding: 1rem;
+  }
+
+  .score-number {
+    font-size: 3.5rem;
+  }
+
+  .damage-value {
+    font-size: 3rem;
+  }
+
+  .breakdown-item {
+    grid-template-columns: 100px 1fr 50px;
+    gap: 0.5rem;
+  }
+
+  .breakdown-label {
+    font-size: 0.9rem;
+  }
+}
